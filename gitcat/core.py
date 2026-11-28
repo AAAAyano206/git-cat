@@ -198,7 +198,7 @@ ACHIEVEMENTS: Tuple[Achievement, ...] = (
     Achievement("night_owl", "夜猫子", "在凌晨 0–5 点提交", "🌙"),
     Achievement("early_bird", "早起猫", "在早上 5–8 点提交", "🌅"),
     Achievement("bug_hunter", "除虫专家", "提交信息里带 fix/bug/修", "🐛"),
-    Achievement("big_commit", "大工程", "单次改动 500 行以上", "🏗️"),
+    Achievement("big_commit", "大工程", "单次改动 500 行以上", "🧱"),
     Achievement("level_5", "五级达成", "升到 5 级", "⭐"),
     Achievement("level_10", "十级猫又", "升到 10 级", "🌀"),
 )

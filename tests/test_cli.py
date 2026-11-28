@@ -71,3 +71,32 @@ def test_sync_imports_history(tmp_path, monkeypatch, capsys):
     assert cli.main(["sync"]) == 0
     state = json.loads((repo / ".gitcat" / "state.json").read_text(encoding="utf-8"))
     assert state["commits"] == 3
+
+
+def test_hook_install_and_uninstall(tmp_path, monkeypatch):
+    repo = tmp_path / "repo3"
+    repo.mkdir()
+    git(repo, "init", "-q")
+    monkeypatch.chdir(repo)
+
+    assert cli.main(["init", "--name", "钩子猫"]) == 0
+    hook = repo / ".git" / "hooks" / "post-commit"
+    assert hook.exists()
+    assert "gitcat" in hook.read_text(encoding="utf-8")
+
+    assert cli.main(["uninstall"]) == 0
+    assert not hook.exists()
+
+
+def test_existing_hook_is_backed_up(tmp_path, monkeypatch):
+    repo = tmp_path / "repo4"
+    repo.mkdir()
+    git(repo, "init", "-q")
+    hooks_dir = repo / ".git" / "hooks"
+    hooks_dir.mkdir(parents=True, exist_ok=True)
+    (hooks_dir / "post-commit").write_text("#!/bin/sh\necho hi\n", encoding="utf-8")
+    monkeypatch.chdir(repo)
+
+    assert cli.main(["init", "--name", "备份猫"]) == 0
+    assert (hooks_dir / "post-commit.bak").exists()
+    assert "gitcat" in (hooks_dir / "post-commit").read_text(encoding="utf-8")

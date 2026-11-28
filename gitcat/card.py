@@ -52,12 +52,12 @@ def render_card(state: Dict[str, Any]) -> str:
     filled = max(0.0, min(1.0, lvl.progress)) * bar_w
 
     cat_lines = []
-    line_h = 27
+    line_h = 28
     total_h = line_h * (len(stage.art) - 1)
     start_y = 158 - total_h / 2
     for index, art in enumerate(stage.art):
         cat_lines.append(
-            '<text x="46" y="%s" font-family="%s" font-size="21" '
+            '<text x="48" y="%s" font-family="%s" font-size="22" '
             'fill="#f0a6ca" xml:space="preserve">%s</text>'
             % (start_y + index * line_h, FONT, escape(art))
         )
@@ -86,7 +86,7 @@ def render_card(state: Dict[str, Any]) -> str:
         "</defs>",
         '<rect x="0.5" y="0.5" width="%d" height="%d" rx="16" fill="url(#bg)" '
         'stroke="#2d333b"/>' % (WIDTH - 1, HEIGHT - 1),
-        '<circle cx="150" cy="150" r="86" fill="#ff8fc7" opacity="0.05"/>',
+        '<circle cx="138" cy="150" r="90" fill="#ff8fc7" opacity="0.05"/>',
         "".join(cat_lines),
         '<line x1="238" y1="40" x2="238" y2="262" stroke="#262c36"/>',
         _text(268, 70, state.get("name", "小喵"), 26, "#e6edf3", "bold"),

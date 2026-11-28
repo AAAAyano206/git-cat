@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 97,
-  "commits": 3,
+  "total_xp": 114,
+  "commits": 4,
   "current_streak": 1,
   "best_streak": 1,
   "last_day": "2026-11-28",
-  "insertions": 1661,
-  "deletions": 11,
+  "insertions": 1696,
+  "deletions": 23,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -17,9 +17,20 @@
   "seen": [
     "c1e75574addbf349867f79befa2f6eeaeb83c9df",
     "afc7386f8249094f12bb82fd6587f30a0ca44e07",
-    "1b88d1211eee3afc52c1f5aafb8e551e6935811b"
+    "1b88d1211eee3afc52c1f5aafb8e551e6935811b",
+    "ff573cca65f1a83ead81e14986a42932718c32ce"
   ],
   "history": [
+    {
+      "hash": "ff573cca65f1a83ead81e14986a42932718c32ce",
+      "day": "2026-11-28",
+      "ts": 1795860505,
+      "msg": "chore: 更新猫卡",
+      "xp": 17,
+      "insertions": 35,
+      "deletions": 12,
+      "files": 2
+    },
     {
       "hash": "1b88d1211eee3afc52c1f5aafb8e551e6935811b",
       "day": "2026-11-28",
