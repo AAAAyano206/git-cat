@@ -2,21 +2,44 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 62,
-  "commits": 1,
+  "total_xp": 97,
+  "commits": 3,
   "current_streak": 1,
   "best_streak": 1,
   "last_day": "2026-11-28",
-  "insertions": 1607,
-  "deletions": 0,
+  "insertions": 1661,
+  "deletions": 11,
   "achievements": [
     "first_commit",
-    "big_commit"
+    "big_commit",
+    "bug_hunter"
   ],
   "seen": [
-    "c1e75574addbf349867f79befa2f6eeaeb83c9df"
+    "c1e75574addbf349867f79befa2f6eeaeb83c9df",
+    "afc7386f8249094f12bb82fd6587f30a0ca44e07",
+    "1b88d1211eee3afc52c1f5aafb8e551e6935811b"
   ],
   "history": [
+    {
+      "hash": "1b88d1211eee3afc52c1f5aafb8e551e6935811b",
+      "day": "2026-11-28",
+      "ts": 1795860505,
+      "msg": "fix: 保留猫猫原画的对齐，测试全绿",
+      "xp": 17,
+      "insertions": 1,
+      "deletions": 2,
+      "files": 1
+    },
+    {
+      "hash": "afc7386f8249094f12bb82fd6587f30a0ca44e07",
+      "day": "2026-11-28",
+      "ts": 1795860497,
+      "msg": "chore: 首张猫卡与投喂记录",
+      "xp": 18,
+      "insertions": 53,
+      "deletions": 9,
+      "files": 2
+    },
     {
       "hash": "c1e75574addbf349867f79befa2f6eeaeb83c9df",
       "day": "2026-11-28",
