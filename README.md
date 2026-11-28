@@ -137,6 +137,14 @@ git add .gitcat && git commit -m "chore: adopt a cat"
 - 不想让某次提交被发现？`GITCAT_DISABLE=1 git commit ...`。
 - 已有的 `post-commit` 钩子不会被覆盖，`gitcat init` 会先备份成 `post-commit.bak`。
 
+## 发版
+
+1. 改 `pyproject.toml` 和包里 `__init__.py` 的版本号，在 `CHANGELOG.md` 顶部补一段 `## v0.2.0`
+2. `git tag -a v0.2.0 -m "v0.2.0" && git push origin v0.2.0`
+3. `release` 工作流会自动跑测试、构建 wheel/sdist，并按 CHANGELOG 生成中文 Release
+
+要重发已有版本，就在 Actions 里手动跑 `release`、填上 tag——会更新那次 Release 的说明和附件。
+
 ## 开发
 
 ```bash
