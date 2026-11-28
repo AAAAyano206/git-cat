@@ -2,17 +2,19 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 415,
-  "commits": 9,
+  "total_xp": 475,
+  "commits": 10,
   "current_streak": 1,
   "best_streak": 1,
   "last_day": "2026-11-28",
-  "insertions": 10464,
+  "insertions": 12304,
   "deletions": 23,
   "achievements": [
     "first_commit",
     "big_commit",
-    "bug_hunter"
+    "bug_hunter",
+    "commits_10",
+    "level_5"
   ],
   "seen": [
     "c1e75574addbf349867f79befa2f6eeaeb83c9df",
@@ -23,9 +25,20 @@
     "6764b9e113a03fdb282854dd3293659ea1b0ab37",
     "ebba089ddc0eb7c3e906840f0f8c3aecf1852a66",
     "6a39059945037cfb2dd16514cb5113fbbc1dd804",
-    "99546b6fee8cfd478ef2d70e4692e249ad17e6ac"
+    "99546b6fee8cfd478ef2d70e4692e249ad17e6ac",
+    "fc845205c7f85ed1bf134fd38077669e23a72efa"
   ],
   "history": [
+    {
+      "hash": "fc845205c7f85ed1bf134fd38077669e23a72efa",
+      "day": "2026-11-28",
+      "ts": 1795874405,
+      "msg": "ci: 发布前校验 tag 与 pyproject 版本一致",
+      "xp": 60,
+      "insertions": 1840,
+      "deletions": 0,
+      "files": 21
+    },
     {
       "hash": "99546b6fee8cfd478ef2d70e4692e249ad17e6ac",
       "day": "2026-11-28",
