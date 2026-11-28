@@ -2,14 +2,30 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 0,
-  "commits": 0,
-  "current_streak": 0,
-  "best_streak": 0,
-  "last_day": null,
-  "insertions": 0,
+  "total_xp": 62,
+  "commits": 1,
+  "current_streak": 1,
+  "best_streak": 1,
+  "last_day": "2026-11-28",
+  "insertions": 1607,
   "deletions": 0,
-  "achievements": [],
-  "seen": [],
-  "history": []
+  "achievements": [
+    "first_commit",
+    "big_commit"
+  ],
+  "seen": [
+    "c1e75574addbf349867f79befa2f6eeaeb83c9df"
+  ],
+  "history": [
+    {
+      "hash": "c1e75574addbf349867f79befa2f6eeaeb83c9df",
+      "day": "2026-11-28",
+      "ts": 1795860496,
+      "msg": "feat: git-cat v0.1.0 —— 每次 commit 都是一次投喂",
+      "xp": 62,
+      "insertions": 1607,
+      "deletions": 0,
+      "files": 18
+    }
+  ]
 }
