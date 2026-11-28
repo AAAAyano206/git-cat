@@ -6,7 +6,7 @@
 
 你的仓库里住着一只猫。提交得越多，它长得越大：幼猫 → 小猫 → 大猫 → 猫又 → 猫神。
 
-[![test](https://github.com/ayano/git-cat/actions/workflows/test.yml/badge.svg)](https://github.com/ayano/git-cat/actions/workflows/test.yml)
+[![test](https://github.com/AAAAyano206/git-cat/actions/workflows/test.yml/badge.svg)](https://github.com/AAAAyano206/git-cat/actions/workflows/test.yml)
 
 ![cat card](cat.svg)
 
@@ -138,7 +138,7 @@ git add .gitcat && git commit -m "chore: adopt a cat"
 ## 开发
 
 ```bash
-git clone https://github.com/ayano/git-cat
+git clone https://github.com/AAAAyano206/git-cat
 cd git-cat
 python -m venv .venv && . .venv/bin/activate
 pip install -e . pytest
