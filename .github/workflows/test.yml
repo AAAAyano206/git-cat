@@ -7,7 +7,8 @@ on:
 
 jobs:
   pytest:
-    runs-on: ubuntu-latest
+    # 3.9 在新 runner 镜像上已没有预编译包，固定在 22.04 上跑
+    runs-on: ${{ matrix.python-version == '3.9' && 'ubuntu-22.04' || 'ubuntu-latest' }}
     strategy:
       matrix:
         python-version: ["3.9", "3.12"]
