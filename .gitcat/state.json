@@ -2,12 +2,12 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 174,
-  "commits": 5,
+  "total_xp": 234,
+  "commits": 6,
   "current_streak": 1,
   "best_streak": 1,
   "last_day": "2026-11-28",
-  "insertions": 3409,
+  "insertions": 5134,
   "deletions": 23,
   "achievements": [
     "first_commit",
@@ -19,9 +19,20 @@
     "afc7386f8249094f12bb82fd6587f30a0ca44e07",
     "1b88d1211eee3afc52c1f5aafb8e551e6935811b",
     "ff573cca65f1a83ead81e14986a42932718c32ce",
-    "34e5cb8cfd24cda0057ef16d50903c06089d0c16"
+    "34e5cb8cfd24cda0057ef16d50903c06089d0c16",
+    "6764b9e113a03fdb282854dd3293659ea1b0ab37"
   ],
   "history": [
+    {
+      "hash": "6764b9e113a03fdb282854dd3293659ea1b0ab37",
+      "day": "2026-11-28",
+      "ts": 1795861014,
+      "msg": "ci: 3.9 固定到 ubuntu-22.04，旧镜像已无 3.9 预编译包",
+      "xp": 60,
+      "insertions": 1725,
+      "deletions": 0,
+      "files": 19
+    },
     {
       "hash": "34e5cb8cfd24cda0057ef16d50903c06089d0c16",
       "day": "2026-11-28",
