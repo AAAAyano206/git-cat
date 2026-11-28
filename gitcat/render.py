@@ -81,9 +81,8 @@ def status_lines(state: dict, paint: Optional[Paint] = None) -> List[str]:
     days = core.days_since_feed(state)
 
     lines: List[str] = []
-    width = max(len(line) for line in stage.art)
     for art_line in stage.art:
-        lines.append(p.pink("  " + art_line.center(width)))
+        lines.append(p.pink("  " + art_line))
     lines.append("")
 
     header = "%s  %s  %s" % (
