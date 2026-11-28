@@ -7,6 +7,7 @@
 你的仓库里住着一只猫。提交得越多，它长得越大：幼猫 → 小猫 → 大猫 → 猫又 → 猫神。
 
 [![test](https://github.com/AAAAyano206/git-cat/actions/workflows/test.yml/badge.svg)](https://github.com/AAAAyano206/git-cat/actions/workflows/test.yml)
+[![cat card](https://github.com/AAAAyano206/git-cat/actions/workflows/cat-card.yml/badge.svg)](https://github.com/AAAAyano206/git-cat/actions/workflows/cat-card.yml)
 
 ![cat card](cat.svg)
 

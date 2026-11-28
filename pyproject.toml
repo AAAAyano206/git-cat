@@ -24,6 +24,7 @@ gitcat = "gitcat.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/AAAAyano206/git-cat"
+Repository = "https://github.com/AAAAyano206/git-cat"
 
 [tool.hatch.build.targets.wheel]
 packages = ["gitcat"]
