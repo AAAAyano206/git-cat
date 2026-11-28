@@ -1,0 +1,45 @@
+name: cat card
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 每天刷新一次心情（不提交就没得吃，猫会饿）
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    # 防止 bot 自己提交的卡片更新触发下一次循环
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装 git-cat
+        run: pip install .
+
+      - name: 补喂漏掉的提交并刷新猫卡
+        run: |
+          gitcat init --no-hook || true
+          gitcat sync
+          gitcat card -o cat.svg
+
+      - name: 提交更新
+        run: |
+          if git diff --quiet -- .gitcat/state.json cat.svg; then
+            echo "猫没有变化，今天不提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .gitcat/state.json cat.svg
+          git commit -m "chore: update cat card [skip ci]"
+          git push

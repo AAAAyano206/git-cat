@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "git-cat"
+version = "0.1.0"
+description = "把你的 git 仓库变成一只会升级的猫：每次提交都是一次投喂。"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ayano" }]
+keywords = ["git", "cli", "cat", "gamification", "hook"]
+classifiers = [
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = []
+
+[project.scripts]
+gitcat = "gitcat.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ayano/git-cat"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gitcat"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
