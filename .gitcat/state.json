@@ -2,12 +2,12 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 114,
-  "commits": 4,
+  "total_xp": 174,
+  "commits": 5,
   "current_streak": 1,
   "best_streak": 1,
   "last_day": "2026-11-28",
-  "insertions": 1696,
+  "insertions": 3409,
   "deletions": 23,
   "achievements": [
     "first_commit",
@@ -18,9 +18,20 @@
     "c1e75574addbf349867f79befa2f6eeaeb83c9df",
     "afc7386f8249094f12bb82fd6587f30a0ca44e07",
     "1b88d1211eee3afc52c1f5aafb8e551e6935811b",
-    "ff573cca65f1a83ead81e14986a42932718c32ce"
+    "ff573cca65f1a83ead81e14986a42932718c32ce",
+    "34e5cb8cfd24cda0057ef16d50903c06089d0c16"
   ],
   "history": [
+    {
+      "hash": "34e5cb8cfd24cda0057ef16d50903c06089d0c16",
+      "day": "2026-11-28",
+      "ts": 1795860952,
+      "msg": "chore: 仓库地址指向 AAAAyano206/git-cat",
+      "xp": 60,
+      "insertions": 1713,
+      "deletions": 0,
+      "files": 19
+    },
     {
       "hash": "ff573cca65f1a83ead81e14986a42932718c32ce",
       "day": "2026-11-28",
