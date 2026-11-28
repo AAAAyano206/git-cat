@@ -2,12 +2,12 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 535,
-  "commits": 11,
+  "total_xp": 596,
+  "commits": 12,
   "current_streak": 1,
   "best_streak": 1,
   "last_day": "2026-11-28",
-  "insertions": 14169,
+  "insertions": 16053,
   "deletions": 23,
   "achievements": [
     "first_commit",
@@ -27,9 +27,20 @@
     "6a39059945037cfb2dd16514cb5113fbbc1dd804",
     "99546b6fee8cfd478ef2d70e4692e249ad17e6ac",
     "fc845205c7f85ed1bf134fd38077669e23a72efa",
-    "2574f35ef60673e17534b1f09409433af6b78740"
+    "2574f35ef60673e17534b1f09409433af6b78740",
+    "0a57b7cef6f270f0dd315258541c189b71de5183"
   ],
   "history": [
+    {
+      "hash": "0a57b7cef6f270f0dd315258541c189b71de5183",
+      "day": "2026-11-28",
+      "ts": 1795874709,
+      "msg": "docs: 补充发版流程",
+      "xp": 61,
+      "insertions": 1884,
+      "deletions": 0,
+      "files": 21
+    },
     {
       "hash": "2574f35ef60673e17534b1f09409433af6b78740",
       "day": "2026-11-28",
