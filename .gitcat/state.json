@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 1856,
-  "commits": 102,
+  "total_xp": 1940,
+  "commits": 104,
   "current_streak": 2,
   "best_streak": 2,
   "last_day": "2026-11-29",
-  "insertions": 16281,
-  "deletions": 121,
+  "insertions": 17314,
+  "deletions": 145,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -17,7 +17,8 @@
     "level_5",
     "early_bird",
     "night_owl",
-    "commits_100"
+    "commits_100",
+    "level_10"
   ],
   "seen": [
     "c1e75574addbf349867f79befa2f6eeaeb83c9df",
@@ -121,9 +122,31 @@
     "e8c96c464240fad24af221083e1c4fb148dbd4ab",
     "821ba60885e164d47763eee5f9132afa3dda7e15",
     "01b8943d665a73f96582d678725e7929d52af7f4",
-    "61e4b999af24af3f36c218cc8ae75cb7352ea971"
+    "61e4b999af24af3f36c218cc8ae75cb7352ea971",
+    "f1b1d6b0f5fe3f88742f409eb8a0afd99cfa78eb",
+    "69380ed9e4df2f50adfd35999996f27e16cc99f6"
   ],
   "history": [
+    {
+      "hash": "69380ed9e4df2f50adfd35999996f27e16cc99f6",
+      "day": "2026-11-29",
+      "ts": 1795921304,
+      "msg": "fix: 成就过多时截断显示 +N，猫卡不再溢出",
+      "xp": 39,
+      "insertions": 22,
+      "deletions": 6,
+      "files": 5
+    },
+    {
+      "hash": "f1b1d6b0f5fe3f88742f409eb8a0afd99cfa78eb",
+      "day": "2026-11-29",
+      "ts": 1795920891,
+      "msg": "chore: update cat card [skip ci]",
+      "xp": 45,
+      "insertions": 1011,
+      "deletions": 18,
+      "files": 2
+    },
     {
       "hash": "61e4b999af24af3f36c218cc8ae75cb7352ea971",
       "day": "2026-11-29",
