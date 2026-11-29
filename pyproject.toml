@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "git-cat"
-version = "0.1.1"
+version = "0.1.2"
 description = "把你的 git 仓库变成一只会升级的猫：每次提交都是一次投喂。"
 readme = "README.md"
 requires-python = ">=3.9"

@@ -22,7 +22,7 @@
 <text x="628" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end" xml:space="preserve">90%</text>
 <text x="268" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start" xml:space="preserve">🍚 102 次投喂    🔥 连续 2 天    🏆 最长 2 天</text>
 <text x="268" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start" xml:space="preserve">✍️  16.4k 行改动    🐾 8 个成就</text>
-<text x="268" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#f0a6ca" font-weight="normal" text-anchor="start" xml:space="preserve">🐾 初次见面 · 🧱 大工程 · 🐛 除虫专家 · 🍚 十次投喂 · ⭐ 五级达成 · 🌅 早起猫  +2</text>
+<text x="268" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#f0a6ca" font-weight="normal" text-anchor="start" xml:space="preserve">🐾 初次见面 · 🧱 大工程 · 🐛 除虫专家 · +5</text>
 <text x="46" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#6e7681" font-weight="bold" text-anchor="start" letter-spacing="1" xml:space="preserve">git-cat</text>
 <text x="714" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#6e7681" font-weight="normal" text-anchor="end" xml:space="preserve">每次提交都是一次投喂</text>
 </svg>

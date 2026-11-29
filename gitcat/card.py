@@ -62,9 +62,18 @@ def render_card(state: Dict[str, Any]) -> str:
             % (start_y + index * line_h, FONT, escape(art))
         )
 
-    chip = " · ".join("%s %s" % (a.icon, a.name) for a in unlocked[:6])
-    if len(unlocked) > 6:
-        chip += "  +%d" % (len(unlocked) - 6)
+    chips = []
+    used = 0
+    for achievement in unlocked:
+        piece = "%s %s" % (achievement.icon, achievement.name)
+        width = sum(16 if ord(ch) > 0x2E80 else 8 for ch in piece) + 20
+        if chips and used + width > 330:
+            break
+        chips.append(piece)
+        used += width
+    if len(chips) < len(unlocked):
+        chips.append("+%d" % (len(unlocked) - len(chips)))
+    chip = " · ".join(chips)
     if not chip:
         chip = "还没有成就，快去投喂吧"
 
