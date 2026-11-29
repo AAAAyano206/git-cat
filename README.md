@@ -56,6 +56,14 @@ gitcat                    # 看看它现在怎么样
 
 `gitcat init` 会创建 `.gitcat/state.json`、安装 `.git/hooks/post-commit`，然后打印一只幼猫。
 
+猫默认只看得见**当前仓库**的提交。如果每天的成果散在几十个仓库里，让猫挨饿就太可怜了：
+
+```bash
+gitcat sync --github <你的 GitHub 用户名>   # 读回所有仓库里你写的提交
+```
+
+仓库自带的猫卡工作流就是这么跑的：每次推送或每天定时，用 `GITHUB_TOKEN` 把所有仓库的提交投喂给猫，所以猫的等级和连续天数跟着**你的整个账号**走，而不是某一个仓库。（远端提交拿不到行数统计，经验只按「基础 + 提交信息关键词」算。）
+
 想让猫跟着仓库走，把 `.gitcat/state.json` 一起提交就好：
 
 ```bash
@@ -69,6 +77,7 @@ git add .gitcat && git commit -m "chore: adopt a cat"
 | `gitcat` / `gitcat status` | 看猫 |
 | `gitcat init [--name 名字] [--no-hook]` | 领养一只猫 |
 | `gitcat sync` | 把仓库已有的提交补喂给它 |
+| `gitcat sync --github AAAAyano206` | 把整个账号下所有仓库的提交都喂给它（`--since 90` 控制回溯天数） |
 | `gitcat log -n 10` | 最近的投喂记录 |
 | `gitcat name 新名字` | 改名 |
 | `gitcat card -o cat.svg` | 生成 README 用的 SVG 猫卡 |

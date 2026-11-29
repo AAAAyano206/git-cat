@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -27,9 +29,11 @@ jobs:
         run: pip install .
 
       - name: 补喂漏掉的提交并刷新猫卡
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gitcat init --no-hook || true
-          gitcat sync
+          gitcat sync --github AAAAyano206 --since 120 || gitcat sync
           gitcat card -o cat.svg
 
       - name: 提交更新

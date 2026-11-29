@@ -11,6 +11,7 @@ from typing import Any, List, Optional
 from . import card, core, hooks, render
 from . import __version__
 from . import state as state_mod
+from . import remote
 from .git_utils import GitError, all_commits, latest_commit, repo_root
 
 EPILOG = """常用命令：
@@ -37,7 +38,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_init.add_argument("--no-hook", action="store_true", help="只创建状态，不安装钩子")
     p_init.add_argument("--force", action="store_true", help="覆盖已有的猫（会重新投喂）")
 
-    sub.add_parser("sync", help="把仓库已有提交补喂给猫")
+    p_sync = sub.add_parser("sync", help="把仓库已有提交补喂给猫")
+    p_sync.add_argument("--github", metavar="LOGIN", help="顺带喂账号下所有仓库的提交")
+    p_sync.add_argument("--since", type=int, default=90, metavar="DAYS", help="--github 回溯天数（默认 90）")
     sub.add_parser("status", help="查看猫的状态")
     sub.add_parser("achievements", help="列出全部成就")
     sub.add_parser("uninstall", help="卸载钩子（保留猫的数据）")
@@ -124,7 +127,28 @@ def cmd_sync(args) -> int:
     state = _require_state(root)
     if state is None:
         return 1
-    commits = all_commits(root)
+    try:
+        commits = all_commits(root)
+    except GitError:
+        commits = []
+    if args.github:
+        try:
+            commits = commits + remote.commits(
+                args.github,
+                since_days=args.since,
+                token=os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN"),
+            )
+        except remote.RemoteError as exc:
+            print("远端没喂成功：%s" % exc, file=sys.stderr)
+            return 2
+        seen = set()
+        unique = []
+        for commit in sorted(commits, key=lambda item: item.ts):
+            if commit.hash in seen:
+                continue
+            seen.add(commit.hash)
+            unique.append(commit)
+        commits = unique
     before = int(state["total_xp"])
     fed = 0
     for commit in commits:
