@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 7218,
-  "commits": 349,
-  "current_streak": 6,
-  "best_streak": 6,
-  "last_day": "2026-12-03",
-  "insertions": 19651,
-  "deletions": 296,
+  "total_xp": 7523,
+  "commits": 359,
+  "current_streak": 7,
+  "best_streak": 7,
+  "last_day": "2026-12-04",
+  "insertions": 21193,
+  "deletions": 1795,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -19,7 +19,8 @@
     "night_owl",
     "commits_100",
     "level_10",
-    "streak_3"
+    "streak_3",
+    "streak_7"
   ],
   "seen": [
     "c1e75574addbf349867f79befa2f6eeaeb83c9df",
@@ -370,9 +371,119 @@
     "33ec0a9f0b78bc66c8f22a28f836624f65b1cbc5",
     "d5216cfe76ded8124a2cf35d94e2df7db6234684",
     "e52e467b5de2cddba53fddd123172e54c3410679",
-    "20ebc9b82f0660bb3d9f32da8e6f2a918c62f689"
+    "20ebc9b82f0660bb3d9f32da8e6f2a918c62f689",
+    "543d9790ffc56e5eb25bf9dcae4548e726f6c432",
+    "805621fa86affc09637cf6238bd9e402f0d3cc9d",
+    "71ecbf7bcbe0cc5b2f4c0c539af5800a1f1867a8",
+    "139a79578c06128160770889d7c8b4fbffb41e28",
+    "0f065a81a540876cac15088a4ec72d9963c83a34",
+    "942ccbcba328fc52adbc1fb8e4bcd072a66abbbf",
+    "5bc3ac6e44fc0dfff62ae14e88c456fc13228851",
+    "113b7a41b9b945ef2f37da608e49de89110d3c12",
+    "ed99253a26fe1465c16d2cb2848dec57df5f0ed0",
+    "b2c8b385150baef61ec51c07b117fceca7789d2d"
   ],
   "history": [
+    {
+      "hash": "b2c8b385150baef61ec51c07b117fceca7789d2d",
+      "day": "2026-12-04",
+      "ts": 1796370371,
+      "msg": "Verify moving vehicle, occluded wheel, and relit cabin across masters",
+      "xp": 27,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "ed99253a26fe1465c16d2cb2848dec57df5f0ed0",
+      "day": "2026-12-04",
+      "ts": 1796366794,
+      "msg": "Validate native H3 dual-wheel motion and publish three-shot follow-up",
+      "xp": 27,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "113b7a41b9b945ef2f37da608e49de89110d3c12",
+      "day": "2026-12-04",
+      "ts": 1796361423,
+      "msg": "Verify real Golf photographs and a continuous second-cabin occupant",
+      "xp": 27,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "5bc3ac6e44fc0dfff62ae14e88c456fc13228851",
+      "day": "2026-12-04",
+      "ts": 1796358582,
+      "msg": "Validate real crest, cabin continuity and dynamic scene variants",
+      "xp": 29,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "942ccbcba328fc52adbc1fb8e4bcd072a66abbbf",
+      "day": "2026-12-04",
+      "ts": 1796355778,
+      "msg": "Validate four automotive variant routes for a funded pilot",
+      "xp": 29,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "0f065a81a540876cac15088a4ec72d9963c83a34",
+      "day": "2026-12-04",
+      "ts": 1796353741,
+      "msg": "Publish verified two-stage brake lights and coupled sunrise",
+      "xp": 29,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "139a79578c06128160770889d7c8b4fbffb41e28",
+      "day": "2026-12-04",
+      "ts": 1796349730,
+      "msg": "Order technical evidence captions by page",
+      "xp": 29,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "71ecbf7bcbe0cc5b2f4c0c539af5800a1f1867a8",
+      "day": "2026-12-04",
+      "ts": 1796349638,
+      "msg": "Add intermediate evidence and measured data to the Word reports",
+      "xp": 31,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "805621fa86affc09637cf6238bd9e402f0d3cc9d",
+      "day": "2026-12-04",
+      "ts": 1796348571,
+      "msg": "Redraw report workflows and show per-experiment artifacts",
+      "xp": 29,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "543d9790ffc56e5eb25bf9dcae4548e726f6c432",
+      "day": "2026-12-03",
+      "ts": 1796338816,
+      "msg": "chore: update cat card [skip ci]",
+      "xp": 48,
+      "insertions": 1542,
+      "deletions": 1499,
+      "files": 2
+    },
     {
       "hash": "20ebc9b82f0660bb3d9f32da8e6f2a918c62f689",
       "day": "2026-12-03",
@@ -3267,106 +3378,6 @@
       "hash": "77ed3f6a4bfce7039bb9cc626b43502d778d44c6",
       "day": "2026-11-28",
       "ts": 1795874558,
-      "msg": "chore: update cat card [skip ci]",
-      "xp": 17,
-      "insertions": 20,
-      "deletions": 9,
-      "files": 2
-    },
-    {
-      "hash": "cfccdf1a566005276fd13951ca4bf2e7c2b704f7",
-      "day": "2026-11-28",
-      "ts": 1795874550,
-      "msg": "ci: 发布工作流支持手动重发指定 tag",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "bda2f4cb86dd7406f84fa357c4954593bd33580d",
-      "day": "2026-11-28",
-      "ts": 1795874454,
-      "msg": "ci: 发布前校验 tag 与 pyproject 版本一致",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "7ca3f9738348248eb0bae13f4f883fa82e07d9b3",
-      "day": "2026-11-28",
-      "ts": 1795874440,
-      "msg": "ci: 发布前校验 tag 与 pyproject 版本一致",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "6a01aca2e597039ab4b0d4b0c090fad0a73c39e5",
-      "day": "2026-11-28",
-      "ts": 1795874427,
-      "msg": "chore: update cat card [skip ci]",
-      "xp": 17,
-      "insertions": 26,
-      "deletions": 13,
-      "files": 2
-    },
-    {
-      "hash": "e42ba3b245a20c49c36a0bd2369cda082d394401",
-      "day": "2026-11-28",
-      "ts": 1795874425,
-      "msg": "ci: 发布前校验 tag 与 pyproject 版本一致",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "f6fb2c8b4fe7df3e707ac15f423d63d9e19a1d02",
-      "day": "2026-11-28",
-      "ts": 1795874411,
-      "msg": "ci: 发布前校验 tag 与 pyproject 版本一致",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "7ce2a95030e3b228db66f267d8665237a59ad4c2",
-      "day": "2026-11-28",
-      "ts": 1795874305,
-      "msg": "ci: tag 触发自动发布（构建 wheel/sdist 并创建 Release）",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "748f8f5e179e7efaed88b76adde5a4a0f7f6c677",
-      "day": "2026-11-28",
-      "ts": 1795874291,
-      "msg": "ci: tag 触发自动发布（构建 wheel/sdist 并创建 Release）",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "7b6f761a9f46229deb9810ce7a38c1b6d0967eaa",
-      "day": "2026-11-28",
-      "ts": 1795874278,
-      "msg": "ci: tag 触发自动发布（构建 wheel/sdist 并创建 Release）",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "433664cf4d33d355bf10dd68a0370106a9c49ec8",
-      "day": "2026-11-28",
-      "ts": 1795874272,
       "msg": "chore: update cat card [skip ci]",
       "xp": 17,
       "insertions": 20,
