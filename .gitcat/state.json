@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 7523,
-  "commits": 359,
+  "total_xp": 7586,
+  "commits": 361,
   "current_streak": 7,
   "best_streak": 7,
   "last_day": "2026-12-04",
-  "insertions": 21193,
-  "deletions": 1795,
+  "insertions": 21319,
+  "deletions": 1910,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -381,9 +381,31 @@
     "5bc3ac6e44fc0dfff62ae14e88c456fc13228851",
     "113b7a41b9b945ef2f37da608e49de89110d3c12",
     "ed99253a26fe1465c16d2cb2848dec57df5f0ed0",
-    "b2c8b385150baef61ec51c07b117fceca7789d2d"
+    "b2c8b385150baef61ec51c07b117fceca7789d2d",
+    "8c711c61440dbb98dca0000bd04fb9db744c3ac3",
+    "9e6c4ecafd55e39113261c4e5a0ad41f1ac954eb"
   ],
   "history": [
+    {
+      "hash": "9e6c4ecafd55e39113261c4e5a0ad41f1ac954eb",
+      "day": "2026-12-04",
+      "ts": 1796395052,
+      "msg": "Consolidate automotive ad research and validation in one Word guide",
+      "xp": 24,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "8c711c61440dbb98dca0000bd04fb9db744c3ac3",
+      "day": "2026-12-04",
+      "ts": 1796386502,
+      "msg": "chore: update cat card [skip ci]",
+      "xp": 39,
+      "insertions": 126,
+      "deletions": 115,
+      "files": 2
+    },
     {
       "hash": "b2c8b385150baef61ec51c07b117fceca7789d2d",
       "day": "2026-12-04",
@@ -3363,26 +3385,6 @@
       "insertions": 0,
       "deletions": 0,
       "files": 0
-    },
-    {
-      "hash": "adf777d50b9d338de4cdb149a9ee87ea53ca558b",
-      "day": "2026-11-28",
-      "ts": 1795874563,
-      "msg": "ci: 发布工作流支持手动重发指定 tag",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "77ed3f6a4bfce7039bb9cc626b43502d778d44c6",
-      "day": "2026-11-28",
-      "ts": 1795874558,
-      "msg": "chore: update cat card [skip ci]",
-      "xp": 17,
-      "insertions": 20,
-      "deletions": 9,
-      "files": 2
     }
   ]
 }
