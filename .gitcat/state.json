@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 7586,
-  "commits": 361,
-  "current_streak": 7,
-  "best_streak": 7,
-  "last_day": "2026-12-04",
-  "insertions": 21319,
-  "deletions": 1910,
+  "total_xp": 7623,
+  "commits": 362,
+  "current_streak": 8,
+  "best_streak": 8,
+  "last_day": "2026-12-05",
+  "insertions": 21351,
+  "deletions": 1940,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -383,9 +383,20 @@
     "ed99253a26fe1465c16d2cb2848dec57df5f0ed0",
     "b2c8b385150baef61ec51c07b117fceca7789d2d",
     "8c711c61440dbb98dca0000bd04fb9db744c3ac3",
-    "9e6c4ecafd55e39113261c4e5a0ad41f1ac954eb"
+    "9e6c4ecafd55e39113261c4e5a0ad41f1ac954eb",
+    "493ba052fba1f7a2d7f84c7c942576ccd5493272"
   ],
   "history": [
+    {
+      "hash": "493ba052fba1f7a2d7f84c7c942576ccd5493272",
+      "day": "2026-12-05",
+      "ts": 1796448393,
+      "msg": "chore: update cat card [skip ci]",
+      "xp": 37,
+      "insertions": 32,
+      "deletions": 30,
+      "files": 2
+    },
     {
       "hash": "9e6c4ecafd55e39113261c4e5a0ad41f1ac954eb",
       "day": "2026-12-04",
@@ -3370,16 +3381,6 @@
       "hash": "592da4cb39e58727a3256401d03b226aa6dd11e2",
       "day": "2026-11-28",
       "ts": 1795874592,
-      "msg": "ci: 发布工作流支持手动重发指定 tag",
-      "xp": 10,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "6a60e837a214a2089a595ad28e60f988e57936a8",
-      "day": "2026-11-28",
-      "ts": 1795874578,
       "msg": "ci: 发布工作流支持手动重发指定 tag",
       "xp": 10,
       "insertions": 0,
