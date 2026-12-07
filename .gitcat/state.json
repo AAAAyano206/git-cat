@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 7623,
-  "commits": 362,
-  "current_streak": 8,
-  "best_streak": 8,
-  "last_day": "2026-12-05",
-  "insertions": 21351,
-  "deletions": 1940,
+  "total_xp": 7766,
+  "commits": 366,
+  "current_streak": 10,
+  "best_streak": 10,
+  "last_day": "2026-12-07",
+  "insertions": 21375,
+  "deletions": 1963,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -384,9 +384,53 @@
     "b2c8b385150baef61ec51c07b117fceca7789d2d",
     "8c711c61440dbb98dca0000bd04fb9db744c3ac3",
     "9e6c4ecafd55e39113261c4e5a0ad41f1ac954eb",
-    "493ba052fba1f7a2d7f84c7c942576ccd5493272"
+    "493ba052fba1f7a2d7f84c7c942576ccd5493272",
+    "d259f1b956e9d95d2a457a5640b0dc99bb8c908a",
+    "a6d651a445bc41dc098823260907da6d11929c94",
+    "441e3902e8bd5505e6a334a1489b7365942e8b51",
+    "14f627a494a5890e9399d48f04976d28aa718ec8"
   ],
   "history": [
+    {
+      "hash": "14f627a494a5890e9399d48f04976d28aa718ec8",
+      "day": "2026-12-07",
+      "ts": 1796615754,
+      "msg": "Illustrate original H3 VAE INT8 weights and CPU dequantization",
+      "xp": 35,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "441e3902e8bd5505e6a334a1489b7365942e8b51",
+      "day": "2026-12-07",
+      "ts": 1796610062,
+      "msg": "Clarify how to choose among the three production routes",
+      "xp": 35,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "a6d651a445bc41dc098823260907da6d11929c94",
+      "day": "2026-12-07",
+      "ts": 1796607808,
+      "msg": "Restore technical evidence in the unified automotive research guide",
+      "xp": 35,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "d259f1b956e9d95d2a457a5640b0dc99bb8c908a",
+      "day": "2026-12-06",
+      "ts": 1796533312,
+      "msg": "chore: update cat card [skip ci]",
+      "xp": 38,
+      "insertions": 24,
+      "deletions": 23,
+      "files": 2
+    },
     {
       "hash": "493ba052fba1f7a2d7f84c7c942576ccd5493272",
       "day": "2026-12-05",
@@ -3343,46 +3387,6 @@
       "ts": 1795874744,
       "msg": "docs: 补充发版流程",
       "xp": 11,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "c51ee7d4a93593d540ac50b5ed43af4827824903",
-      "day": "2026-11-28",
-      "ts": 1795874730,
-      "msg": "docs: 补充发版流程",
-      "xp": 11,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "92ed5c57c51d871d9f0a8bdf743d97f4ba0c3ef3",
-      "day": "2026-11-28",
-      "ts": 1795874725,
-      "msg": "chore: update cat card [skip ci]",
-      "xp": 17,
-      "insertions": 20,
-      "deletions": 9,
-      "files": 2
-    },
-    {
-      "hash": "9601bae4fd4d0c04e962af6b2b40fc2f9b0ba381",
-      "day": "2026-11-28",
-      "ts": 1795874716,
-      "msg": "docs: 补充发版流程",
-      "xp": 11,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "592da4cb39e58727a3256401d03b226aa6dd11e2",
-      "day": "2026-11-28",
-      "ts": 1795874592,
-      "msg": "ci: 发布工作流支持手动重发指定 tag",
-      "xp": 10,
       "insertions": 0,
       "deletions": 0,
       "files": 0

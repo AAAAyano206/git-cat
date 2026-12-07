@@ -17,10 +17,10 @@
 <text x="268" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" fill="#e6edf3" font-weight="bold" text-anchor="start" xml:space="preserve">喵喵</text>
 <text x="268" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#ffd166" font-weight="bold" text-anchor="start" xml:space="preserve">Lv.19</text><text x="330" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#f0a6ca" font-weight="normal" text-anchor="start" xml:space="preserve">猫神</text>
 <rect x="268" y="118" width="360" height="12" rx="6" fill="#21262d"/>
-<rect x="268" y="118" width="281.9" height="12" rx="6" fill="url(#xp)"/>
-<text x="268" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" xml:space="preserve">603 / 770 XP</text>
-<text x="628" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end" xml:space="preserve">78%</text>
-<text x="268" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start" xml:space="preserve">🍚 362 次投喂    🔥 连续 8 天    🏆 最长 8 天</text>
+<rect x="268" y="118" width="348.8" height="12" rx="6" fill="url(#xp)"/>
+<text x="268" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" xml:space="preserve">746 / 770 XP</text>
+<text x="628" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end" xml:space="preserve">96%</text>
+<text x="268" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start" xml:space="preserve">🍚 366 次投喂    🔥 连续 10 天    🏆 最长 10 天</text>
 <text x="268" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start" xml:space="preserve">✍️  23.3k 行改动    🐾 11 个成就</text>
 <text x="268" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#f0a6ca" font-weight="normal" text-anchor="start" xml:space="preserve">🐾 初次见面 · 🧱 大工程 · 🐛 除虫专家 · +8</text>
 <text x="46" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#6e7681" font-weight="bold" text-anchor="start" letter-spacing="1" xml:space="preserve">git-cat</text>
