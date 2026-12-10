@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 8597,
-  "commits": 390,
-  "current_streak": 11,
-  "best_streak": 11,
-  "last_day": "2026-12-08",
-  "insertions": 21688,
-  "deletions": 2250,
+  "total_xp": 8790,
+  "commits": 396,
+  "current_streak": 13,
+  "best_streak": 13,
+  "last_day": "2026-12-10",
+  "insertions": 21720,
+  "deletions": 2280,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -412,9 +412,75 @@
     "666ecb6b9d8c1a2d014cffd354836a2635ed9886",
     "5fb74c0ef86d565352905634803f2ee38045db23",
     "7cb29f7288b66e37efa4c10b94b61fec9692768f",
-    "d7397faa2ec8c024a4ea71916d381ca907309296"
+    "d7397faa2ec8c024a4ea71916d381ca907309296",
+    "87631cc179176f449ad930bea4b2d6d40811f060",
+    "1fe4ea26bc8064344b2afe9b4d003770eedc3c1b",
+    "d44b8f5b5ee42cb09785da6af37560b25b4898d9",
+    "a0de4e79572a7dea9b1452cb9ecde73f9fe7adac",
+    "9e7b3bfc627eb73ccae17d4b19c713230ae869f9",
+    "35921f7420c4f1b4c5d8973ac2ec9baf3f13ac10"
   ],
   "history": [
+    {
+      "hash": "35921f7420c4f1b4c5d8973ac2ec9baf3f13ac10",
+      "day": "2026-12-10",
+      "ts": 1796904959,
+      "msg": "docs: login.py 模块注释同步新的学生端登录链",
+      "xp": 31,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "9e7b3bfc627eb73ccae17d4b19c713230ae869f9",
+      "day": "2026-12-10",
+      "ts": 1796904929,
+      "msg": "fix: 登录入口改为学生空间（client_id=student），不再走门户入口",
+      "xp": 34,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "a0de4e79572a7dea9b1452cb9ecde73f9fe7adac",
+      "day": "2026-12-10",
+      "ts": 1796903865,
+      "msg": "Refine external front-panel paint and shadow continuity",
+      "xp": 30,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "d44b8f5b5ee42cb09785da6af37560b25b4898d9",
+      "day": "2026-12-10",
+      "ts": 1796903072,
+      "msg": "Publish full intake comparisons and stronger paint retake",
+      "xp": 30,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "1fe4ea26bc8064344b2afe9b4d003770eedc3c1b",
+      "day": "2026-12-10",
+      "ts": 1796897256,
+      "msg": "Benchmark H3 and MP4 intake for paint variants",
+      "xp": 30,
+      "insertions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    {
+      "hash": "87631cc179176f449ad930bea4b2d6d40811f060",
+      "day": "2026-12-09",
+      "ts": 1796806057,
+      "msg": "chore: update cat card [skip ci]",
+      "xp": 38,
+      "insertions": 32,
+      "deletions": 30,
+      "files": 2
+    },
     {
       "hash": "d7397faa2ec8c024a4ea71916d381ca907309296",
       "day": "2026-12-08",
@@ -3351,66 +3417,6 @@
       "ts": 1795916565,
       "msg": "feat: vault v0.1.0：本地密钥管家（加密仓库、TOTP、审计链、age 风格文件加密）",
       "xp": 21,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "53d45e351f600c6ef4a1fce399f729b6a616d6ae",
-      "day": "2026-11-29",
-      "ts": 1795916328,
-      "msg": "docs: 加 test / release 徽章",
-      "xp": 20,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "16ecadf5afc9eaf720da87a37ec1a595a3e46da7",
-      "day": "2026-11-29",
-      "ts": 1795916233,
-      "msg": "feat: nestd v0.1.0：内容寻址、块级去重、局域网 TLS 同步",
-      "xp": 21,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "6479f8244782f00157cf4060185604c572375c3b",
-      "day": "2026-11-29",
-      "ts": 1795915907,
-      "msg": "chore: 版本号 0.1.1",
-      "xp": 19,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "fca35f5500a423915b64b08691915df327ce32cf",
-      "day": "2026-11-29",
-      "ts": 1795915897,
-      "msg": "feat: 人脸检测与聚类（Vision + 余弦聚类），补 Web 人物页",
-      "xp": 21,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "2050b47a0f26a4713da7df2c7126b364a7b2894d",
-      "day": "2026-11-29",
-      "ts": 1795915764,
-      "msg": "docs: 加 CI 与 release 徽章",
-      "xp": 20,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "9636278c38faa0eacf769fb8a4533c62eaa44d78",
-      "day": "2026-11-29",
-      "ts": 1795915687,
-      "msg": "ci: 发布工作流安装 dev 依赖，CI 里也能跑测试",
-      "xp": 19,
       "insertions": 0,
       "deletions": 0,
       "files": 0
