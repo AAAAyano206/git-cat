@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 9343,
-  "commits": 412,
-  "current_streak": 16,
-  "best_streak": 16,
-  "last_day": "2026-12-13",
-  "insertions": 22001,
-  "deletions": 2540,
+  "total_xp": 9380,
+  "commits": 413,
+  "current_streak": 17,
+  "best_streak": 17,
+  "last_day": "2026-12-14",
+  "insertions": 22024,
+  "deletions": 2562,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -434,9 +434,20 @@
     "52e5ef67c96c99ef121068829d520f9106c86bfa",
     "bcfd80ea11d0f626feb9ba9d0187a24b83736b00",
     "c21b9f5226e44cea1f7b5d60cc5bfa7aaa8a8504",
-    "7c73bfe8cc31728ada57bc43f0ae0a89595ece55"
+    "7c73bfe8cc31728ada57bc43f0ae0a89595ece55",
+    "3a392228b931a6fa919daf721c98a98d50aeea49"
   ],
   "history": [
+    {
+      "hash": "3a392228b931a6fa919daf721c98a98d50aeea49",
+      "day": "2026-12-14",
+      "ts": 1797248773,
+      "msg": "chore: update cat card [skip ci]",
+      "xp": 37,
+      "insertions": 23,
+      "deletions": 22,
+      "files": 2
+    },
     {
       "hash": "7c73bfe8cc31728ada57bc43f0ae0a89595ece55",
       "day": "2026-12-13",
@@ -3422,16 +3433,6 @@
       "day": "2026-11-29",
       "ts": 1795924554,
       "msg": "feat: nest v0.6.0 运维（Prometheus 指标、诊断、体检、整包备份恢复）",
-      "xp": 21,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "25f4aa540a82924dc06ec52afee16b2213493ab1",
-      "day": "2026-11-29",
-      "ts": 1795924400,
-      "msg": "feat: nest v0.5.0 网页控制台与 PWA",
       "xp": 21,
       "insertions": 0,
       "deletions": 0,
