@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 9454,
-  "commits": 415,
-  "current_streak": 19,
-  "best_streak": 19,
-  "last_day": "2026-12-16",
-  "insertions": 22071,
-  "deletions": 2607,
+  "total_xp": 9497,
+  "commits": 416,
+  "current_streak": 20,
+  "best_streak": 20,
+  "last_day": "2026-12-17",
+  "insertions": 22097,
+  "deletions": 2632,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -437,9 +437,20 @@
     "7c73bfe8cc31728ada57bc43f0ae0a89595ece55",
     "3a392228b931a6fa919daf721c98a98d50aeea49",
     "91d2c1d5a19ccfb00e9bb24791a5c153551b281b",
-    "a537896ee61aa7b0ce3cafbbe13c4bb9cd15bcb0"
+    "a537896ee61aa7b0ce3cafbbe13c4bb9cd15bcb0",
+    "2d4c97e7ef81a8767ccb5cf435d3c19db4b71405"
   ],
   "history": [
+    {
+      "hash": "2d4c97e7ef81a8767ccb5cf435d3c19db4b71405",
+      "day": "2026-12-17",
+      "ts": 1797480107,
+      "msg": "chore: update cat card [skip ci]",
+      "xp": 43,
+      "insertions": 26,
+      "deletions": 25,
+      "files": 2
+    },
     {
       "hash": "a537896ee61aa7b0ce3cafbbe13c4bb9cd15bcb0",
       "day": "2026-12-16",
@@ -3426,16 +3437,6 @@
       "ts": 1795925287,
       "msg": "test: 加并发压测脚本并在 README 记录数据",
       "xp": 19,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "b959e88b36b1da124b13033f47e113db52a66f28",
-      "day": "2026-11-29",
-      "ts": 1795925039,
-      "msg": "feat: nest v0.7.0 混合检索与分享链接",
-      "xp": 21,
       "insertions": 0,
       "deletions": 0,
       "files": 0
