@@ -2,13 +2,13 @@
   "version": 1,
   "name": "喵喵",
   "created_at": "2026-11-28T18:08:16+08:00",
-  "total_xp": 9497,
-  "commits": 416,
-  "current_streak": 20,
-  "best_streak": 20,
-  "last_day": "2026-12-17",
-  "insertions": 22097,
-  "deletions": 2632,
+  "total_xp": 9539,
+  "commits": 417,
+  "current_streak": 21,
+  "best_streak": 21,
+  "last_day": "2026-12-18",
+  "insertions": 22120,
+  "deletions": 2654,
   "achievements": [
     "first_commit",
     "big_commit",
@@ -438,9 +438,20 @@
     "3a392228b931a6fa919daf721c98a98d50aeea49",
     "91d2c1d5a19ccfb00e9bb24791a5c153551b281b",
     "a537896ee61aa7b0ce3cafbbe13c4bb9cd15bcb0",
-    "2d4c97e7ef81a8767ccb5cf435d3c19db4b71405"
+    "2d4c97e7ef81a8767ccb5cf435d3c19db4b71405",
+    "e17d8486dcefac75583b8f190d0fca872ba7ae0f"
   ],
   "history": [
+    {
+      "hash": "e17d8486dcefac75583b8f190d0fca872ba7ae0f",
+      "day": "2026-12-18",
+      "ts": 1797564257,
+      "msg": "chore: update cat card [skip ci]",
+      "xp": 42,
+      "insertions": 23,
+      "deletions": 22,
+      "files": 2
+    },
     {
       "hash": "2d4c97e7ef81a8767ccb5cf435d3c19db4b71405",
       "day": "2026-12-17",
@@ -3427,16 +3438,6 @@
       "ts": 1795927504,
       "msg": "feat: 阿喵猫娘人设插件 v1.2.0",
       "xp": 21,
-      "insertions": 0,
-      "deletions": 0,
-      "files": 0
-    },
-    {
-      "hash": "0c001cb8685aeb710c875f29f5913b7fd85cd369",
-      "day": "2026-11-29",
-      "ts": 1795925287,
-      "msg": "test: 加并发压测脚本并在 README 记录数据",
-      "xp": 19,
       "insertions": 0,
       "deletions": 0,
       "files": 0
